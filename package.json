@@ -40,7 +40,7 @@
     "@types/node": "26.6.6",
     "oxfmt": "0.78.0",
     "oxlint": "1.94.0",
-    "temporal-polyfill": "1.0.8",
+    "temporal-polyfill": "1.0.9",
     "tsx": "4.23.15",
     "typescript": "7.0.2"
   },
